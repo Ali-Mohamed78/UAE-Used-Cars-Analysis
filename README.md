@@ -1,1 +1,88 @@
 # UAE-Used-Cars-Analysis
+# UAE Used Cars Market Analysis: Cleaning and EDA of 10K Messy Listings with Python
+
+Python project that profiles, cleans, and explores 10,300 raw UAE used-car listings to understand the market and what drives advertised prices.
+
+* **Tools:** Python · pandas · matplotlib · Google Colab / Jupyter
+* **Files:** `uae_used_car_python_project.ipynb` (full workflow) · `uae_used_cars_10k_uncleaned.csv` (raw data)
+
+* **Data Source:** Based on the [UAE Used Cars Dataset on Kaggle](https://www.kaggle.com/datasets/mohamedsaad254/uae-used-cars-analysis-full-project-v1-0?select=uae_used_cars_10k.csv) *(Note: Raw data was intentionally modified to simulate real-world data cleaning challenges like missing values, mixed formats).*
+
+---
+
+## Business Problem
+A used-car showroom needs to understand the UAE used-car market to make better-informed inventory and pricing decisions. However, the available listings contain inconsistent data, including mixed price formats, invalid vehicle years, and missing or inconsistent values.
+
+This project cleans and explores the listings to understand market composition, examine pricing patterns across vehicle segments, and identify unusually priced listings that may require further review.
+
+---
+
+## Data: Profiling and Cleaning
+* **Raw data:** 10,300 rows × 12 columns
+* **Final cleaned data:** 9,784 rows
+
+| Issue Found in Profiling | Cleaning Action Taken |
+| :--- | :--- |
+| **300 duplicate rows** | Dropped duplicates |
+| **Year:** 727 invalid values (1890, 2035, two-digit years) | Recovered valid years from the first 4 digits of the description |
+| **Price:** Mixed formats (AED, $, commas, K), 206 negatives, 226 zeros | Symbols stripped, "K" expanded; negatives made positive; zeros dropped |
+| **Mileage:** Mixed units, "Unknown", blanks | Units stripped, converted to numeric; unknowns left null |
+| **Cylinders:** 7% null plus "Unknown" text | Set to null; kept un-imputed for transparency |
+| **Transmission:** 6 distinct labels for 2 categories | Mapped cleanly to automatic / manual |
+| **Make (4.1%), Color (2.7%), Location (550) missing** | Make filled from description; others labeled as "unknown" |
+| **Inconsistent text case & column names** | Lowercased text entries and converted column names to `snake_case` |
+
+---
+
+## Analysis Results (EDA)
+
+### 1. What vehicle types and brands dominate the UAE used-car market?
+
+<p align="center">
+  <img src="images/top_10_make.png" alt="Top 10 Makes" width="48%" />
+  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="48%" />
+</p>
+
+> **Insight:** The market is heavily concentrated in SUVs, gasoline cars, and Dubai. Electric and hybrid vehicles combined make up only 1.3% of listings.  
+> **Recommendation:** Focus inventory acquisition and regional marketing on SUVs and mainstream brands located in Dubai.
+
+### 2. Which vehicle attributes are associated with asking prices?
+
+<p align="center">
+  <img src="images/cylinders_vs_price.png" alt="Cylinders vs Price" width="32%" />
+  <img src="images/year_vs_price.png" alt="Year vs Price" width="32%" />
+  <img src="images/mileage_vs_price.png" alt="Mileage vs Price" width="32%" />
+</p>
+
+> **Insight:** Only engine size shows a clear, expected link to price. Surprisingly, year and mileage show almost no linear correlation in this dataset.  
+> **Recommendation:** Segment pricing models by cylinder size; avoid estimating market prices using age or mileage alone with this specific dataset.
+
+### 3. Which vehicle segments have the highest median asking prices?
+
+<p align="center">
+  <img src="images/median_price_make.png" alt="Median Price by Make" width="32%" />
+  <img src="images/median_price_body_type.png" alt="Median Price by Body Type" width="32%" />
+  <img src="images/median_price_fuel_type.png" alt="Median Price by Fuel Type" width="32%" />
+</p>
+
+> **Insight:** Luxury brands and sports body styles sit far above the median. Prices are heavily right-skewed (Mean: AED 246K vs. Median: AED 103K).  
+> **Recommendation:** Always report medians for market benchmarks and analyze luxury/sports cars in a separate tier from mainstream vehicles.
+
+### 4. Which listings have unusually high or low asking prices compared with similar models?
+*Listings priced above $2\times$ or below $0.5\times$ their make/model median were flagged as potential outliers.*
+
+<p align="center">
+  <img src="images/flagged_outliers_table.png" alt="Flagged Outliers Table" width="75%" />
+</p>
+
+> **Insight:** Nearly a quarter of listings deviate sharply from typical model pricing.  
+> **Recommendation:** Perform manual or algorithmic sanity-checks on flagged listings before utilizing them for automated pricing engines or dealer valuations.
+
+---
+
+## Limitations
+* **Price Outliers Kept:** Max price reached AED 14.7M, with 520 listings exceeding AED 1M. *Impact: Means are heavily inflated; medians must be prioritized.*
+* **Zero Price/Mileage Correlation:** Unusual for real-world automotive markets. *Impact: Suggests prices may be synthetic, scraped incorrectly, or unreliable for deep predictive modeling.*
+* **Currency Conversion Assumption:** 433 listings with `$` symbols were treated 1:1 as AED without FX conversion. *Impact: Some foreign-priced listings may be understated.*
+* **Missing Data Imputations Omitted:** Negatives made positive, zeros dropped, and missing mileage/cylinders left null. *Impact: Assumed sign errors; downstream analyses use reduced subsets of data.*
+* **Asking Prices Only:** No actual sale dates, final transaction prices, or vehicle condition reports are included. *Impact: Results reflect advertised market aspirations rather than closed transaction values.*
