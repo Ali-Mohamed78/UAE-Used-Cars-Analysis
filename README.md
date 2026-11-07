@@ -2,7 +2,7 @@
 
 Python project that profiles, cleans, and explores 10,300 raw UAE used-car listings to understand the market and what drives advertised prices.
 
-* **Tools:** Python · pandas · matplotlib · Google Colab / Jupyter
+* **Tools:** Python · pandas · matplotlib · Google Colab 
 * **Files:** `uae_used_car_python_project.ipynb` (full workflow) ·
 * `uae_used_cars_10k_uncleaned.csv` (raw data)
 
@@ -39,8 +39,8 @@ This project cleans and explores the listings to understand market composition, 
 ### 1. What vehicle types and brands dominate the UAE used-car market?
 
 <p align="center">
-  <img src="images/top_10_make.png" alt="Top 10 Makes" width="48%" />
-  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="48%" />
+  <img src="images/top_10_make.png" alt="Top 10 Makes" width="48%" style="display: inline-block; margin: 10px;" />
+  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="48%" style="display: inline-block; margin: 10px;" />
 </p>
 
 > **Insight:** The market is heavily concentrated in SUVs, gasoline cars, and Dubai. Electric and hybrid vehicles combined make up only 1.3% of listings.  
