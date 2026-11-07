@@ -49,9 +49,13 @@ This project cleans and explores the listings to understand market composition, 
 ### 2. Which vehicle attributes are associated with asking prices?
 
 <p align="center">
-  <img src="images/cylinders_vs_price.png" alt="Cylinders vs Price" width="32.5%" />
-  <img src="images/year_vs_price.png" alt="Year vs Price" width="32.5%" />
-  <img src="images/mileage_vs_price.png" alt="Mileage vs Price" width="32.5%" />
+  <img src="images/cylinders_vs_price.png" alt="Cylinders vs Price" width="85%" />
+</p>
+<p align="center">
+  <img src="images/year_vs_price.png" alt="Year vs Price" width="85%" />
+</p>
+<p align="center">
+  <img src="images/mileage_vs_price.png" alt="Mileage vs Price" width="85%" />
 </p>
 
 > **Insight:** Only engine size shows a clear, expected link to price. Surprisingly, year and mileage show almost no linear correlation in this dataset.  
