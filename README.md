@@ -1,10 +1,10 @@
-# UAE-Used-Cars-Analysis
 # UAE Used Cars Market Analysis: Cleaning and EDA of 10K Messy Listings with Python
 
 Python project that profiles, cleans, and explores 10,300 raw UAE used-car listings to understand the market and what drives advertised prices.
 
 * **Tools:** Python · pandas · matplotlib · Google Colab / Jupyter
-* **Files:** `uae_used_car_python_project.ipynb` (full workflow) · `uae_used_cars_10k_uncleaned.csv` (raw data)
+* **Files:** `uae_used_car_python_project.ipynb` (full workflow) ·
+* `uae_used_cars_10k_uncleaned.csv` (raw data)
 
 * **Data Source:** Based on the [UAE Used Cars Dataset on Kaggle](https://www.kaggle.com/datasets/mohamedsaad254/uae-used-cars-analysis-full-project-v1-0?select=uae_used_cars_10k.csv) *(Note: Raw data was intentionally modified to simulate real-world data cleaning challenges like missing values, mixed formats).*
 
