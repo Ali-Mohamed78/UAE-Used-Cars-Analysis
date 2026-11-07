@@ -79,15 +79,14 @@ This project cleans and explores the listings to understand market composition, 
 > **Recommendation:** Always report medians for market benchmarks and analyze luxury/sports cars in a separate tier from mainstream vehicles.
 
 ### 4. Which listings have unusually high or low asking prices compared with similar models?
-*Listings priced above $2\times$ or below $0.5\times$ their make/model median were flagged as potential outliers.*
 
 <p align="center">
   <img src="images/flagged_outliers_table.png" alt="Flagged Outliers Table" width="85%" />
 </p>
 
-> **Insight:** Nearly a quarter of listings deviate sharply from typical model pricing.  
-> **Recommendation:** Perform manual or algorithmic sanity-checks on flagged listings before utilizing them for automated pricing engines or dealer valuations.
-
+> **Insight:** The results show that some vehicle listings are priced at nearly twice their model's median price, while others are listed significantly below it. Grouping vehicles by make and model and calculating the median price helps identify significant differences between individual listing prices and the model's typical price.
+>   
+> **Recommendation:** Investigate vehicles listed below their model's median price by checking their condition, mileage, and type, as these factors affect purchasing decisions and may offer opportunities for higher resale margins.
 ---
 
 ## Limitations
