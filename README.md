@@ -39,8 +39,8 @@ This project cleans and explores the listings to understand market composition, 
 ### 1. What vehicle types and brands dominate the UAE used-car market?
 
 <p align="center">
-  <img src="images/top_10_make.png" alt="Top 10 Makes" width="48%" style="display: inline-block; margin: 10px;" />
-  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="48%" style="display: inline-block; margin: 10px;" />
+  <img src="images/top_10_make.png" alt="Top 10 Makes" width="49%" style="display: inline-block; margin: 10px;" />
+  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="49%" style="display: inline-block; margin: 10px;" />
 </p>
 
 > **Insight:** The market is heavily concentrated in SUVs, gasoline cars, and Dubai. Electric and hybrid vehicles combined make up only 1.3% of listings.  
@@ -49,9 +49,9 @@ This project cleans and explores the listings to understand market composition, 
 ### 2. Which vehicle attributes are associated with asking prices?
 
 <p align="center">
-  <img src="images/cylinders_vs_price.png" alt="Cylinders vs Price" width="32%" />
-  <img src="images/year_vs_price.png" alt="Year vs Price" width="32%" />
-  <img src="images/mileage_vs_price.png" alt="Mileage vs Price" width="32%" />
+  <img src="images/cylinders_vs_price.png" alt="Cylinders vs Price" width="32.5%" />
+  <img src="images/year_vs_price.png" alt="Year vs Price" width="32.5%" />
+  <img src="images/mileage_vs_price.png" alt="Mileage vs Price" width="32.5%" />
 </p>
 
 > **Insight:** Only engine size shows a clear, expected link to price. Surprisingly, year and mileage show almost no linear correlation in this dataset.  
@@ -60,11 +60,10 @@ This project cleans and explores the listings to understand market composition, 
 ### 3. Which vehicle segments have the highest median asking prices?
 
 <p align="center">
-  <img src="images/median_price_make.png" alt="Median Price by Make" width="32%" />
-  <img src="images/median_price_body_type.png" alt="Median Price by Body Type" width="32%" />
-  <img src="images/median_price_fuel_type.png" alt="Median Price by Fuel Type" width="32%" />
+  <img src="images/median_price_make.png" alt="Median Price by Make" width="32.5%" />
+  <img src="images/median_price_body_type.png" alt="Median Price by Body Type" width="32.5%" />
+  <img src="images/median_price_fuel_type.png" alt="Median Price by Fuel Type" width="32.5%" />
 </p>
-
 > **Insight:** Luxury brands and sports body styles sit far above the median. Prices are heavily right-skewed (Mean: AED 246K vs. Median: AED 103K).  
 > **Recommendation:** Always report medians for market benchmarks and analyze luxury/sports cars in a separate tier from mainstream vehicles.
 
@@ -72,7 +71,7 @@ This project cleans and explores the listings to understand market composition, 
 *Listings priced above $2\times$ or below $0.5\times$ their make/model median were flagged as potential outliers.*
 
 <p align="center">
-  <img src="images/flagged_outliers_table.png" alt="Flagged Outliers Table" width="75%" />
+  <img src="images/flagged_outliers_table.png" alt="Flagged Outliers Table" width="85%" />
 </p>
 
 > **Insight:** Nearly a quarter of listings deviate sharply from typical model pricing.  
