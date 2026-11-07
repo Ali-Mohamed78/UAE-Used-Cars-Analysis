@@ -39,9 +39,11 @@ This project cleans and explores the listings to understand market composition, 
 ### 1. What vehicle types and brands dominate the UAE used-car market?
 
 <p align="center">
-  <img src="images/top_10_make.png" alt="Top 10 Makes" width="49%" style="display: inline-block; margin: 10px;" />
-  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="49%" style="display: inline-block; margin: 10px;" />
+  <img src="images/top_10_make.png" alt="Top 10 Makes" width="85%" />
 </p>
+<p align="center">
+  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="85%" />
+</p> 
 
 > **Insight:** The market is heavily concentrated in SUVs, gasoline cars, and Dubai. Electric and hybrid vehicles combined make up only 1.3% of listings.  
 > **Recommendation:** Focus inventory acquisition and regional marketing on SUVs and mainstream brands located in Dubai.
@@ -64,10 +66,15 @@ This project cleans and explores the listings to understand market composition, 
 ### 3. Which vehicle segments have the highest median asking prices?
 
 <p align="center">
-  <img src="images/median_price_make.png" alt="Median Price by Make" width="32.5%" />
-  <img src="images/median_price_body_type.png" alt="Median Price by Body Type" width="32.5%" />
-  <img src="images/median_price_fuel_type.png" alt="Median Price by Fuel Type" width="32.5%" />
+  <img src="images/median_price_make.png" alt="Median Price by Make" width="85%" />
 </p>
+<p align="center">
+  <img src="images/median_price_body_type.png" alt="Median Price by Body Type" width="85%" />
+</p>
+<p align="center">
+  <img src="images/median_price_fuel_type.png" alt="Median Price by Fuel Type" width="85%" />
+</p>
+
 > **Insight:** Luxury brands and sports body styles sit far above the median. Prices are heavily right-skewed (Mean: AED 246K vs. Median: AED 103K).  
 > **Recommendation:** Always report medians for market benchmarks and analyze luxury/sports cars in a separate tier from mainstream vehicles.
 
