@@ -45,7 +45,7 @@ This project cleans and explores the listings to understand market composition, 
   <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="85%" />
 </p> 
 
-> > **Insight:** A few popular brands lead the market, and SUVs are by far the most common body type.
+> **Insight:** A few popular brands lead the market, and SUVs are by far the most common body type.
 > **Recommendation:** Focus inventory acquisition on SUVs and popular brands (mercedes , nissan , toyota).
 
 ### 2. Which vehicle attributes are associated with asking prices?
