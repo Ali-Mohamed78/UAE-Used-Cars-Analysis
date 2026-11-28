@@ -45,8 +45,8 @@ This project cleans and explores the listings to understand market composition, 
   <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="85%" />
 </p> 
 
-> **Insight:** The market is heavily concentrated in SUVs, gasoline cars, and Dubai. Electric and hybrid vehicles combined make up only 1.3% of listings.  
-> **Recommendation:** Focus inventory acquisition and regional marketing on SUVs and mainstream brands located in Dubai.
+> > **Insight:** A few popular brands lead the market, and SUVs are by far the most common body type.
+> **Recommendation:** Focus inventory acquisition on SUVs and popular brands (mercedes , nissan , toyota).
 
 ### 2. Which vehicle attributes are associated with asking prices?
 
