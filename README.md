@@ -76,8 +76,9 @@ This project cleans and explores the listings to understand market composition, 
   <img src="images/median_price_fuel_type.png" alt="Median Price by Fuel Type" width="85%" />
 </p>
 
-> **Insight:** Luxury brands and sports body styles sit far above the median. Prices are heavily right-skewed (Mean: AED 246K vs. Median: AED 103K).  
-> **Recommendation:** Always report medians for market benchmarks and analyze luxury/sports cars in a separate tier from mainstream vehicles.
+> **Insight:** Luxury brands and sports-style bodies have the highest median prices, and electric and hybrid cars are priced above gasoline cars.
+> >
+> **Recommendation:** Treat luxury and sports cars as a separate pricing tier, and use medians as the benchmark.
 
 ### 4. Which listings have unusually high or low asking prices compared with similar models?
 
