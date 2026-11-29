@@ -61,8 +61,9 @@ This project cleans and explores the listings to understand market composition, 
   <img src="images/mileage_vs_price.png" alt="Mileage vs Price" width="85%" />
 </p>
 
-> **Insight:** Only engine size shows a clear, expected link to price. Surprisingly, year and mileage show almost no linear correlation in this dataset.  
-> **Recommendation:** Segment pricing models by cylinder size; avoid estimating market prices using age or mileage alone with this specific dataset.
+> **Insight:** Engine size is the only attribute with a visible link to price: cars with more cylinders tend to be priced higher, while year and mileage show no clear pattern.
+> 
+> **Recommendation:** Price cars by engine size rather than by age or mileage alone.
 
 ### 3. Which vehicle segments have the highest median asking prices?
 
