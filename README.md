@@ -41,21 +41,59 @@ This project cleans and explores the listings to understand market composition, 
 
 ---
 
-## Data: Profiling and Cleaning
-* **Raw data:** 10,300 rows × 12 columns
-* **Final cleaned data:** 9,784 rows
+<h2>Data: Profiling and Cleaning</h2>
 
-| Issue Found in Profiling | Cleaning Action Taken |
-| :--- | :--- |
-| **300 duplicate rows** | Dropped duplicates |
-| **Year:** 727 invalid values (1890, 2035, two-digit years) | Recovered valid years from the first 4 digits of the description |
-| **Price:** Mixed formats (AED, $, commas, K), 206 negatives, 226 zeros | Symbols stripped, "K" expanded; negatives made positive; zeros dropped |
-| **Mileage:** Mixed units, "Unknown", blanks | Units stripped, converted to numeric; unknowns left null |
-| **Cylinders:** 7% null plus "Unknown" text | Set to null; kept un-imputed for transparency |
-| **Transmission:** 6 distinct labels for 2 categories | Mapped cleanly to automatic / manual |
-| **Make (4.1%), Color (2.7%), Location (550) missing** | Make filled from description; others labeled as "unknown" |
-| **Inconsistent text case & column names** | Lowercased text entries and converted column names to `snake_case` |
+<table>
+  <tr>
+    <td><b>Raw data</b></td>
+    <td>10,300 rows × 12 columns</td>
+  </tr>
+  <tr>
+    <td><b>Final cleaned data</b></td>
+    <td>9,784 rows</td>
+  </tr>
+</table>
 
+<br>
+
+<table>
+  <tr>
+    <th align="left">Issue Found in Profiling</th>
+    <th align="left">Cleaning Action Taken</th>
+  </tr>
+  <tr>
+    <td><b>300 duplicate rows</b></td>
+    <td>Dropped duplicates</td>
+  </tr>
+  <tr>
+    <td><b>Year:</b> 727 invalid values (1890, 2035, two-digit years)</td>
+    <td>Recovered valid years from the first 4 digits of the description</td>
+  </tr>
+  <tr>
+    <td><b>Price:</b> Mixed formats (AED, $, commas, K), 206 negatives, 226 zeros</td>
+    <td>Symbols stripped, "K" expanded; negatives made positive; zeros dropped</td>
+  </tr>
+  <tr>
+    <td><b>Mileage:</b> Mixed units, "Unknown", blanks</td>
+    <td>Units stripped, converted to numeric; unknowns left null</td>
+  </tr>
+  <tr>
+    <td><b>Cylinders:</b> 7% null plus "Unknown" text</td>
+    <td>Set to null; kept un-imputed for transparency</td>
+  </tr>
+  <tr>
+    <td><b>Transmission:</b> 6 distinct labels for 2 categories</td>
+    <td>Mapped cleanly to automatic / manual</td>
+  </tr>
+  <tr>
+    <td><b>Make (4.1%), Color (2.7%), Location (550) missing</b></td>
+    <td>Make filled from description; others labeled as "unknown"</td>
+  </tr>
+  <tr>
+    <td><b>Inconsistent text case & column names</b></td>
+    <td>Lowercased text entries and converted column names to <code>snake_case</code></td>
+  </tr>
+</table>
 ---
 
 ## Analysis Results (EDA)
