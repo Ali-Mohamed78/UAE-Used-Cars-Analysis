@@ -174,9 +174,9 @@ A used-car showroom needs to make inventory and pricing decisions, but its listi
   <img src="images/flagged_outliers_table.png" alt="Flagged Outliers Table" width="85%" />
 </p>
 
-> **Insight:** The results show that some vehicle listings are priced at nearly twice their model's median price, while others are listed significantly below it. Grouping vehicles by make and model and calculating the median price helps identify significant differences between individual listing prices and the model's typical price.
+> **Insight:** Some listings are priced at nearly twice their model's median, while others sit well below it.
 >
-> **Recommendation:** Investigate vehicles listed below their model's median price by checking their condition, mileage, and type, as these factors affect purchasing decisions and may offer opportunities for higher resale margins.
+> **Recommendation:** Investigate listings priced below their model's median, as they may offer higher resale margins.
 ---
 
 ## Limitations
