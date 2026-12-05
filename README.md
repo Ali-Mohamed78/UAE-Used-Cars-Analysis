@@ -1,5 +1,12 @@
 # UAE Used Cars Market Analysis: Cleaning and EDA of 10K Messy Listings with Python
 
+<p align="center">
+  <img src="images/dashboard_page_one.png" alt="Dashboard Page 1" width="85%" />
+</p>
+<p align="center">
+  <img src="images/dashboard_page_two.png" alt="Dashboard Page 2" width="85%" />
+</p>
+
 Python project that profiles, cleans, and explores 10,300 raw UAE used-car listings to understand the market and what drives advertised prices.
 
 * **Tools:** Python · pandas · matplotlib · Google Colab 
