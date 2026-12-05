@@ -116,10 +116,8 @@ A used-car showroom needs to make inventory and pricing decisions, but its listi
 ### 1. What vehicle types and brands dominate the UAE used-car market?
 
 <p align="center">
-  <img src="images/top_10_make.png" alt="Top 10 Makes" width="85%" />
-</p>
-<p align="center">
-  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="85%" />
+  <img src="images/top_10_make.png" alt="Top 10 Makes" width="48%" />
+  <img src="images/top_10_body_type.png" alt="Top 10 Body Types" width="48%" />
 </p>
 
 > **Insight:** A few popular brands lead the market, and SUVs are by far the most common body type.
@@ -129,17 +127,17 @@ A used-car showroom needs to make inventory and pricing decisions, but its listi
 ### 2. Which vehicle attributes are associated with asking prices?
 
 <p align="center">
-  <img src="images/cylinders_vs_price.png" alt="Cylinders vs Price" width="85%" />
+  <img src="images/cylinders_vs_price.png" alt="Cylinders vs Price" width="70%" />
 </p>
 
 <details>
 <summary><b>View year and mileage charts</b></summary>
 
 <p align="center">
-  <img src="images/year_vs_price.png" alt="Year vs Price" width="85%" />
+  <img src="images/year_vs_price.png" alt="Year vs Price" width="70%" />
 </p>
 <p align="center">
-  <img src="images/mileage_vs_price.png" alt="Mileage vs Price" width="85%" />
+  <img src="images/mileage_vs_price.png" alt="Mileage vs Price" width="70%" />
 </p>
 
 </details>
@@ -151,17 +149,17 @@ A used-car showroom needs to make inventory and pricing decisions, but its listi
 ### 3. Which vehicle segments have the highest median asking prices?
 
 <p align="center">
-  <img src="images/median_price_make.png" alt="Median Price by Make" width="85%" />
+  <img src="images/median_price_make.png" alt="Median Price by Make" width="70%" />
 </p>
 
 <details>
 <summary><b>View body type and fuel type charts</b></summary>
 
 <p align="center">
-  <img src="images/median_price_body_type.png" alt="Median Price by Body Type" width="85%" />
+  <img src="images/median_price_body_type.png" alt="Median Price by Body Type" width="70%" />
 </p>
 <p align="center">
-  <img src="images/median_price_fuel_type.png" alt="Median Price by Fuel Type" width="85%" />
+  <img src="images/median_price_fuel_type.png" alt="Median Price by Fuel Type" width="70%" />
 </p>
 
 </details>
@@ -179,7 +177,6 @@ A used-car showroom needs to make inventory and pricing decisions, but its listi
 > **Insight:** The results show that some vehicle listings are priced at nearly twice their model's median price, while others are listed significantly below it. Grouping vehicles by make and model and calculating the median price helps identify significant differences between individual listing prices and the model's typical price.
 >
 > **Recommendation:** Investigate vehicles listed below their model's median price by checking their condition, mileage, and type, as these factors affect purchasing decisions and may offer opportunities for higher resale margins.
-
 ---
 
 ## Limitations
