@@ -94,7 +94,7 @@ This project cleans and explores the listings to understand market composition, 
     <td>Lowercased text entries and converted column names to <code>snake_case</code></td>
   </tr>
 </table>
----
+
 
 ## Analysis Results (EDA)
 
