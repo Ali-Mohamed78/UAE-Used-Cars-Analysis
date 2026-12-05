@@ -7,14 +7,32 @@
   <img src="images/project_dashboard_page_two.png" alt="Dashboard Page 2" width="85%" />
 </p>
 
-Python project that profiles, cleans, and explores 10,300 raw UAE used-car listings to understand the market and what drives advertised prices.
-
-* **Tools:** Python · pandas · matplotlib · Google Colab 
-* **Files:** `uae_used_car_python_project.ipynb` (full workflow) ·
-* `uae_used_cars_10k_uncleaned.csv` (raw data)
-
-* **Data Source:** Based on the [UAE Used Cars Dataset on Kaggle](https://www.kaggle.com/datasets/mohamedsaad254/uae-used-cars-analysis-full-project-v1-0?select=uae_used_cars_10k.csv) *(Note: Raw data was intentionally modified to simulate real-world data cleaning challenges like missing values, mixed formats).*
-
+<table>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>Python · pandas · matplotlib · Power BI · Google Colab</td>
+  </tr>
+  <tr>
+    <td><b>Notebook</b></td>
+    <td><a href="uae_used_car_python_project.ipynb">uae_used_car_python_project.ipynb</a> (full workflow)</td>
+  </tr>
+  <tr>
+    <td><b>Raw Data</b></td>
+    <td><a href="uae_used_cars_10k_uncleaned.csv">uae_used_cars_10k_uncleaned.csv</a> (10,300 rows)</td>
+  </tr>
+  <tr>
+    <td><b>Cleaned Data</b></td>
+    <td><a href="uae_used_cars_cleaned.csv">uae_used_cars_cleaned.csv</a> (9,784 rows)</td>
+  </tr>
+  <tr>
+    <td><b>Dashboard</b></td>
+    <td><a href="uae_used_cars_dashboard.pbix">Download the Power BI file (.pbix)</a></td>
+  </tr>
+  <tr>
+    <td><b>Source</b></td>
+    <td><a href="https://www.kaggle.com/datasets/mohamedsaad254/uae-used-cars-analysis-full-project-v1-0?select=uae_used_cars_10k.csv">Kaggle UAE Used Cars dataset</a>, deliberately altered with missing values and mixed formats to simulate real-world cleaning challenges</td>
+  </tr>
+</table>
 ---
 
 ## Business Problem
