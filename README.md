@@ -1,4 +1,4 @@
-# UAE Used Cars Market Analysis: Cleaning and EDA of 10K Messy Listings with Python
+# UAE Used Cars Market Analysis: 10K Messy Listings to Pricing Insights with Python & Power BI
 
 <p align="center">
   <img src="images/project_dashboard_page_one.png" alt="Dashboard Page 1" width="85%" />
