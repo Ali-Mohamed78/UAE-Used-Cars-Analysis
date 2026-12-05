@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td><b>Dashboard</b></td>
-    <td><a href="uae_used_cars_dashboard.pbix">Download the Power BI file (.pbix)</a></td>
+    <td><a href="uae_used_cars_project_dashboard.pbix">Download the Power BI file (.pbix)</a></td>
   </tr>
   <tr>
     <td><b>Source</b></td>
@@ -116,9 +116,42 @@ This project cleans and explores the listings to understand market composition, 
 > **Recommendation:** Investigate vehicles listed below their model's median price by checking their condition, mileage, and type, as these factors affect purchasing decisions and may offer opportunities for higher resale margins.
 ---
 
-## Limitations
-* **Price Outliers Kept:** Max price reached AED 14.7M, with 520 listings exceeding AED 1M. *Impact: Means are heavily inflated; medians must be prioritized.*
-* **Zero Price/Mileage Correlation:** Unusual for real-world automotive markets. *Impact: Suggests prices may be synthetic, scraped incorrectly, or unreliable for deep predictive modeling.*
-* **Currency Conversion Assumption:** 433 listings with `$` symbols were treated 1:1 as AED without FX conversion. *Impact: Some foreign-priced listings may be understated.*
-* **Missing Data Imputations Omitted:** Negatives made positive, zeros dropped, and missing mileage/cylinders left null. *Impact: Assumed sign errors; downstream analyses use reduced subsets of data.*
-* **Asking Prices Only:** No actual sale dates, final transaction prices, or vehicle condition reports are included. *Impact: Results reflect advertised market aspirations rather than closed transaction values.*
+<h2>Limitations</h2>
+
+<table>
+  <tr>
+    <th align="left">Limitation</th>
+    <th align="left">Detail</th>
+    <th align="left">Impact</th>
+  </tr>
+  <tr>
+    <td><b>Price outliers kept</b></td>
+    <td>Max price AED 14.7M; 520 listings above AED 1M</td>
+    <td>Means are inflated, so the analysis uses medians</td>
+  </tr>
+  <tr>
+    <td><b>No clear price-mileage link</b></td>
+    <td>Price shows no clear relationship with year or mileage</td>
+    <td>Prices may be synthetic or scraped incorrectly, limiting predictive modeling</td>
+  </tr>
+  <tr>
+    <td><b>Currency assumption</b></td>
+    <td>433 listings priced in <code>$</code> treated 1:1 as AED</td>
+    <td>Some prices may be understated</td>
+  </tr>
+  <tr>
+    <td><b>Negative prices converted</b></td>
+    <td>206 negative prices assumed to be sign errors</td>
+    <td>Any genuine errors would remain as wrong prices</td>
+  </tr>
+  <tr>
+    <td><b>Zeros dropped, gaps left null</b></td>
+    <td>226 zero prices dropped; missing mileage and cylinders not imputed</td>
+    <td>Some analyses use smaller subsets</td>
+  </tr>
+  <tr>
+    <td><b>Asking prices only</b></td>
+    <td>No sale dates, final prices, or condition reports</td>
+    <td>Reflects advertised prices, not closed deals</td>
+  </tr>
+</table>
