@@ -33,7 +33,6 @@
     <td><a href="https://www.kaggle.com/datasets/mohamedsaad254/uae-used-cars-analysis-full-project-v1-0?select=uae_used_cars_10k.csv">Kaggle UAE Used Cars dataset</a>, deliberately altered with missing values and mixed formats to simulate real-world cleaning challenges</td>
   </tr>
 </table>
----
 
 ## Business Problem
 A used-car showroom needs to understand the UAE used-car market to make better-informed inventory and pricing decisions. However, the available listings contain inconsistent data, including mixed price formats, invalid vehicle years, and missing or inconsistent values.
